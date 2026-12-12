@@ -17,12 +17,13 @@ Keep the Secrets section to facts the plot needs; the player agrees not to read 
 
 ## Current situation
 - Session number: <n>
-- Session status: <in progress / ended>   (only "ended" restores Fortune at the next chat)
+- Saved at: session <n>, <in-game date and time> (the character sheet carries the same line)
+- Session status: <in progress / ended>   ("ended": Fortune is restored at the first scene of the next session)
 - End-of-session effects done: <e.g. Corruption Test for greatest exposure: Minor, passed>
 - Fortune now: <n> of <max>
 - In-game date and time (Imperial calendar, p. 289): <e.g. Backertag, 12 Sigmarzeit 2512, evening>
 - Location: <place, region>
-- Immediate situation: <one or two sentences: where the character is and what is happening>
+- Immediate situation: <one or two sentences: the exact scene, and anyone waiting on the character>
 - Active threats: <who or what is hunting or opposing the character>
 
 ## Adventure progress (published adventures, e.g. [EiS] Enemy in Shadows)
@@ -41,6 +42,7 @@ Keep the Secrets section to facts the plot needs; the player agrees not to read 
 - <thread>: <what is known, what is next>
 
 ## Important NPCs
+<!-- Player-facing: no Skill or Characteristic values, Wounds or builds; those go in Secrets. -->
 | Name | Who they are | Attitude to party | Notes |
 |---|---|---|---|
 
@@ -48,7 +50,7 @@ Keep the Secrets section to facts the plot needs; the player agrees not to read 
 - <place>: <what happened, anything left behind>
 
 ## GM rulings (not in the rules)
-<!-- Player-facing: no NPC stats here; NPC builds go in Secrets. -->
+<!-- Player-facing: no NPC Skill or Characteristic values, Wounds, builds or targets; those go in Secrets. Book rules are not rulings: list only what the rules don't cover. -->
 - <ruling and the situation it covers>
 
 ## XP awarded
