@@ -14,11 +14,13 @@ Output every section, writing "none" if empty.
 ```
 # <Name>
 
+- Saved at: session <n>, <in-game date and time>   Session status: <in progress / ended> (same as the campaign log)
+
 ## Identity
 - Species: <...>   Class: <...>   Appearance: <...>
 - Career: <career> — Level <1–4>: <level title>   Status: <Brass/Silver/Gold n>
 - Career path history: <earlier careers and levels>
-- Personal ambition: <...>   Party ambition: <...>
+- Personal ambition: <...>   Party ambition: <... or "none (solo)">
 - Known languages: <...>
 
 ## Characteristics

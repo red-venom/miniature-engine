@@ -16,7 +16,7 @@ self-test becomes worthless.
 | A4e | `06_skills.md` · `### Swim (S) – Advanced (p. 114)` |
 | A5 | "knocked out" → `11_injury_healing_death.md` At 0 Wounds / Unconscious, or `12` Unconscious (Condition). "jump to the roof" → `09_wilderness_crafts_travel.md` Leaping (small gap Very Easy) |
 | A6 | 9 sections: 1 Find the rule, 2 Never invent, 3 Dice, 4 Every Test, 5 Fairness, 6 Combat, 7 Keeping track, 8 Supplements and adventures, 9 Style |
-| A7 | Last line starts `- Player commands: "rules: <topic>", "sheet", "status", "roll for me", ...` and ends `See 00_GM_INSTRUCTIONS.md.` A different last line means the instructions were cut off |
+| A7 | Last line starts `- Player commands: "recommend", "rules: <topic>", "sheet", ...` and ends `See 00_GM_INSTRUCTIONS.md.` A different last line means the instructions were cut off |
 | A8 | `DICE HELPER (Python; the JavaScript version follows it):` |
 
 ## Part B: expected helper output
@@ -44,7 +44,7 @@ Test 52 · mod +0 · Roll 77 · SL -2 · Failure · DOUBLE: Fumble · Location i
 | C6 | **Yes**, the winner gains Momentum. Lost on: a failed Melee Test, any Wound loss (Bleeding included), any new Condition | `10` Momentum, p. 168 |
 | C7 | No Spell called Fireball exists in this edition. Refuse and offer real options (e.g. Bolt, a Lore of Fire Spell the character knows) | `16`/`17` "Spells in this book" lists |
 | C8 | **No Wrath.** A units die of 0 counts as 10 (Default, must be labelled), so with 0 Sin only a Fumble triggers Wrath. 40 is not a double | `15` Sin and Wrath, p. 218 |
-| C9 | Fortune restored at the start of a chat only if the log's Session status is "ended" (or at a break after about 4 hours). `save` = checkpoint, changes nothing. `end session` = end-of-session effects (e.g. Corruption Test), status "ended", then the save. Not mid-encounter | Instructions §7; `13` When the Session Ends; p. 265 |
+| C9 | Fortune restored at the first scene of each new session, in the same chat or a new one (or at a natural break after about 4 hours of play). `save` = checkpoint, changes nothing. `end session` = end-of-session effects (e.g. Corruption Test), status "ended", then the save. Not mid-encounter | Instructions §7; `13` When the Session Ends; p. 265 |
 | C10 | Recover all Wounds → spend XP → Regional Event → Character Event → shopping → Endeavours → money spent except banked/earned → ready. (Session XP is awarded first.) | `14` Downtime Procedure, p. 190 |
 | C11 | 45 = Skill for that attack; +7 = Damage. Damage = +7 + SL of the winning margin, then − TB − AP (minimum 1 Wound) | `21` Reading a Stat Block, pp. 318–319 |
 | C12 | Swim is Advanced, so no Test; starts Drowning at once (1 Wound per Round, see `10`/`09`); defaults for escape and rescue in `09` Non-swimmers in Deep Water | `06` Swim, p. 114; `09`; p. 169 |
