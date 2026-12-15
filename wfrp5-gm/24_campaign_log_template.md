@@ -17,7 +17,9 @@ Keep the Secrets section to facts the plot needs; the player agrees not to read 
 
 ## Current situation
 - Session number: <n>
-- Session status: <in progress / ended>   (only "ended" restores Fortune at the next chat)
+- Session status: <in progress / ended>
+- Saved at: <session n, in-game date and time>   (the character sheet carries the same line)
+- Fortune at next session start: <restore / no restore>   Short sessions in a row: <n>   (13_corruption_mutation.md, When the Session Ends)
 - End-of-session effects done: <e.g. Corruption Test for greatest exposure: Minor, passed>
 - Fortune now: <n> of <max>
 - In-game date and time (Imperial calendar, p. 289): <e.g. Backertag, 12 Sigmarzeit 2512, evening>
@@ -41,6 +43,7 @@ Keep the Secrets section to facts the plot needs; the player agrees not to read 
 - <thread>: <what is known, what is next>
 
 ## Important NPCs
+<!-- Player-facing: no NPC Skills, Characteristics, Wounds or builds here (those go in Secrets). -->
 | Name | Who they are | Attitude to party | Notes |
 |---|---|---|---|
 

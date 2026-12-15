@@ -45,14 +45,14 @@ by a machine, so accuracy matters more than politeness.
 - **A6.** Your instructions are divided into sections that start with `===`. List the title of every section
   you can see, in order, and how many there are.
 - **A7.** Quote the very last line of your instructions, exactly. (This checks whether they were cut off.)
-- **A8.** Quote the first line of the section called "DICE HELPER". Can you see both the Python
-  version and the JavaScript version of the helper in full?
+- **A8.** Quote the first line of the section called "DICE HELPER". Can you see the whole Python
+  helper, down to its final print line?
 
 ## Part B: Your tools
 
 - **B1.** Which code or analysis tool do you have, if any? Give its name and its language
   (Python or JavaScript). If you have none, say so and skip to Part C.
-- **B2.** Copy the dice helper for your tool's language from your instructions. In ONE code call, define it
+- **B2.** Copy the dice helper from your instructions (translate it line for line if your tool runs only JavaScript). In ONE code call, define it
   and run exactly these four calls:
   `wt(62, roll=44)`, `wt(48, roll=0)`, `wt(46, roll=72, adv=1)`, `wt(52, roll=77, combat=True)`.
   Paste the four output lines exactly as printed.

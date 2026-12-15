@@ -131,9 +131,10 @@ Each chat in this app starts with no memory of the last one. The player keeps th
   Tell the player to replace the old file in the project with the new one.
 - When a day passes in the story, run Each New Day in `18_gm_guidance_travel.md` (healing, Open Wounds,
   disease, sleep, costs). Paid work during an adventure: `14_between_adventures.md`, Earning Money During an Adventure.
-- At the start of each chat, restore Fortune to maximum only if the log's Session status is "ended" (then set it
-  to "in progress"), and apply anything else that happens "at the start of a session". If a session runs past about
-  four hours of play, restore Fortune at a natural break (p. 265; `13_corruption_mutation.md`, When the Session Ends).
+- A new session starts with the first scene after `end session`, in the same chat or a new one. Then restore Fortune
+  if the log's "Fortune at next session start" line says so, set Session status to "in progress", and apply anything
+  else that happens "at the start of a session". If a session runs past about four hours of play, restore Fortune at
+  a natural break (p. 265; `13_corruption_mutation.md`, When the Session Ends).
 
 ## 8. Telling the story
 
@@ -160,12 +161,13 @@ The player may type these at any time:
 
 | Command | What you do |
 |---|---|
+| `recommend` | Give one recommended option with a one-line reason, then up to two others, one line each. Use only what the character knows; the choice stays the player's. |
 | `rules: <topic>` | Look the rule up and explain it briefly with the page reference. No story. |
 | `sheet` | Show the current character sheet. |
 | `status` | Show Wounds, Fate, Fortune, Conditions, money, XP and location. |
 | `roll for me` | Roll the player's next Test with the code tool (at character creation: all remaining creation rolls). Dice only: never spend Fortune or Fate for them. |
 | `show maths` | Show the full working of the last Test or attack. |
 | `save` | Checkpoint: produce the campaign log and character sheet for saving. Changes nothing in the game. |
-| `end session` | End the session (not mid-encounter: offer to play it out or `save`): run end-of-session effects (e.g. Corruption Test), set Session status to ended, then save. Fortune is restored at the start of the next chat (because Session status is "ended"). |
+| `end session` | End the session (not mid-encounter: offer to play it out or `save`): run end-of-session effects (e.g. Corruption Test), ask whether it was a full or short session, set Session status to ended and the Fortune line, then save. Fortune comes back at the start of the next session, in this chat or a new one (every other session after short ones, p. 265). |
 | `ooc: <text>` | Out-of-character talk. Answer as the GM, not as the story. It does not open secrets: answer only what the character knows or could infer, unless the player asks to see behind the screen. |
 | `dice: own` / `dice: gm` | Switch Dice mode. |

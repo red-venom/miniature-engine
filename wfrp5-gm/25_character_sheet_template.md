@@ -13,6 +13,7 @@ Output every section, writing "none" if empty.
 
 ```
 # <Name>
+- Saved at: <session n, in-game date and time> (same as the campaign log's line)
 
 ## Identity
 - Species: <...>   Class: <...>   Appearance: <...>
