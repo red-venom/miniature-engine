@@ -14,6 +14,7 @@ Keep the Secrets section to facts the plot needs; the player agrees not to read 
 - Optional rules in use: <none, or e.g. [WoM] Revised Spellcasting> (supplement rules that change core rules; see 26_supplement_conversion.md)
 - Sudden Death default for background NPCs: <yes / no> (confirmed at the start of each fight)
 - Fumbles: <drop weapon (p. 165) / Oops! Table> (chosen once per campaign)
+- Standing orders (player's own words): <none, or each order quoted, and "paused" if paused>
 
 ## Current situation
 - Session number: <n>
