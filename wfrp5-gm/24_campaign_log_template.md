@@ -12,7 +12,7 @@ Keep the Secrets section to facts the plot needs; the player agrees not to read 
 - Fortune offers: <ask / key / never>
 - Standing defence: <Dodge / Melee (…)> · Fortune for Advantage on defence: <yes / no>
 - Optional rules in use: <none, or e.g. [WoM] Revised Spellcasting> (supplement rules that change core rules; see 26_supplement_conversion.md)
-- Sudden Death default for background NPCs: <yes / no> (confirmed at the start of each fight)
+- Sudden Death default for background NPCs: <yes / no> (the GM applies it at the start of each fight and says so; to use the other setting for one fight, the GM asks the player first)
 - Fumbles: <drop weapon (p. 165) / Oops! Table> (chosen once per campaign)
 - Standing orders (player's own words): <none, or each order quoted, and "paused" if paused>
 
@@ -20,7 +20,7 @@ Keep the Secrets section to facts the plot needs; the player agrees not to read 
 - Session number: <n>
 - Session status: <in progress / ended>
 - Saved at: <session n, in-game date and time>   (the character sheet carries the same line)
-- Fortune at next session start: <restore / no restore>   Short sessions in a row: <n>   (13_corruption_mutation.md, When the Session Ends)
+- Fortune at next session start: <restore / no restore>   Short sessions in a row: <n>   (set at "end session"; applied only at the first scene after it, while Session status is "ended"; 13_corruption_mutation.md, When the Session Ends)
 - End-of-session effects done: <e.g. Corruption Test for greatest exposure: Minor, passed>
 - Fortune now: <n> of <max>
 - In-game date and time (Imperial calendar, p. 289): <e.g. Backertag, 12 Sigmarzeit 2512, evening>
