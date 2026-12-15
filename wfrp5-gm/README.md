@@ -34,6 +34,7 @@ You need to do this once. It is easiest on a computer or at claude.ai in a brows
    - `show maths` to see how a roll was worked out
    - `save` to get an updated campaign log and character sheet (a checkpoint; nothing changes in the game)
    - `end session` when you stop for the day (end-of-session rules apply; Fortune comes back next session)
+   - `recommend` when you want the GM's suggestion for what to do next
    - `dice: own` or `dice: gm` to choose who rolls your dice
 
 ## Keep your progress
@@ -50,8 +51,9 @@ Each chat starts with a blank memory. To carry the game over:
 Optional rules from the supplements are off until you ask the GM to switch one on (it records them in your campaign log). The full list is in `26_supplement_conversion.md`.
 
 Long chats slow down and lose detail. If a chat gets long mid-session, type `save`, upload the files, and
-carry on in a new chat: the session continues and Fortune is not restored until you have typed `end session` and started a new chat (or after about
-four hours of play).
+carry on in a new chat: the session continues. Fortune comes back only at the start of a new session, after you type `end session` (in the same
+chat or a new one). The GM asks whether it was a full or short session: after short ones, Fortune comes back every
+other session (p. 265).
 
 ## Files
 
